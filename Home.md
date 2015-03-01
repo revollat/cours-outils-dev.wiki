@@ -2,6 +2,8 @@
 
 * _Ce dont il sera question dans ce cours s'applique à tous les technologies (excepté ce qui concerne composer qui est spécifique au monde PHP)_
 
+* _Ce cours n'a pas vocation à être exhaustif il est destiné à vous lancer sur ces outils, vous montrer comment trouver de l'information pour vous aider à démarrer et surtout à **vous donner envie de les utiliser**
+
 * Les machines perso deviennent de plus en plus puissantes.  
 Permettent de reproduire un environnement de développement pour une application complexe en local.
 
