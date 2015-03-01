@@ -51,4 +51,4 @@ comme pour les transports via cargos, trains, avions, .... le conteneur est une 
 
 ## Les "best practices"
 
-Cf. <>
+Cf. [[best practices|best-practices]]
