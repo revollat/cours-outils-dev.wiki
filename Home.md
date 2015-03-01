@@ -49,3 +49,6 @@ Permettent de reproduire un environnement de développement pour une application
 * Les containers peuvent être facilement déployer sur n'importe ou :  
 comme pour les transports via cargos, trains, avions, .... le conteneur est une "boite standardisé" facilement transportable)
 
+## Les "best practices"
+
+Cf. <>
