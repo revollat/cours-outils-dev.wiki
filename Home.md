@@ -20,7 +20,7 @@ Permettent de reproduire un environnement de développement pour une application
 
 ### Git
 
-* Gestion des sources en local
+* Gestion de code source
 
 * Travail collaboratif décentralisé
 
