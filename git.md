@@ -6,6 +6,7 @@ Git est un système de gestion de code source décentralisé créer en 2005 par 
 * Tester plusieurs idées en "parallèle" ("Branches" dans Git)
 * Travailler là dessus avec vos amis (concept de "Remote")
 
+Github est un service web d'hébergement et de gestion de développement de logiciels, utilisant le logiciel de gestion de versions Git.
 
 http://pcottle.github.io/learnGitBranching/
 
