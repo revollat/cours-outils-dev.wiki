@@ -54,3 +54,7 @@ comme pour les transports via cargos, trains, avions, .... le conteneur est une 
 ## Les "best practices"
 
 Cf. [[best practices|best-practices]]
+
+# Git
+
+Cf. [[git|git]]
