@@ -1,6 +1,6 @@
 # Best practices ?
 
-## Je vous présente : Bill G., développeur web.
+### Je vous présente : Bill G., développeur web.
 
 * Il développe sous Windows
 
