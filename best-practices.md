@@ -15,4 +15,4 @@
 * Il fait de temps en temps des sauvegardes du dossier de son projet
 
 
-Cf. [best-practices-arguments][best-practices-arguments]
+Réflexion de 10 minutes puis :  Cf. [[Arguments|best-practices-arguments]]
