@@ -39,4 +39,12 @@ Et encore on ne parle ici que de 2 personnes qui travaillent sur le projet ... �
 
     * Mouais ... ça peut limiter le dégâts, mais c'est du bricolage
 
+### Quelques réflexions en plus
+
 Où vont être utile les outils : Git, Docker, Composer ?
+
+On aurait pu aussi parler :
+
+* des tests : unitaires, fonctionnels...
+
+* Des méthodes de déploiement de l'application en prod
