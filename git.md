@@ -1,3 +1,12 @@
+# Introduction
+
+Git est un système de gestion de code source décentralisé créer en 2005 par Linus Torvald
+
+* Manipuler vos fichiers sans peur de les "perdre" des données (Historique des modifications)
+* Tester plusieurs idées en "parallèle" ("Branches" dans Git)
+* Travailler là dessus avec vos amis (concept de "Remote")
+
+
 http://pcottle.github.io/learnGitBranching/
 
 http://gitlet.maryrosecook.com/
