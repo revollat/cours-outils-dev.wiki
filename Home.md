@@ -16,3 +16,36 @@ Permettent de reproduire un environnement de développement pour une application
 
 * Tout ça est rendu possible par l'Open Source (et pour l'Open Source)
 
+## Les outils
+
+### Git
+
+* Gestion des sources en local
+
+* Travail collaboratif décentralisé
+
+* Facilite les développements Open Source (cf. pull request dans github)
+
+### Composer
+
+* Dépôt centralisé de lib/class PHP (comme PEAR à son époque, mais en beaucoup plus évolué)
+
+* Facilité d'installation et de mise à jour d'une librairie
+
+* Plus besoin d'embarquer le code source "en dur" dans son projet
+
+* Autoloading des classes / Standards PSR
+
+### Docker
+
+* VM "light"
+
+* Lancer n'importe quel appli en local en une seule commande !
+
+* Pas besoin d'installer les dépendances sur la machine hôte
+
+* Utilisable sous linux (en natif) mais aussi sous Windows et Mac (avec une petite astuce)
+
+* Les containers peuvent être facilement déployer sur n'importe ou :  
+comme pour les transports via cargos, trains, avions, .... le conteneur est une "boite standardisé" facilement transportable)
+
