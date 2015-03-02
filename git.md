@@ -264,12 +264,22 @@ Donc, `git reset` sans argument réinitialise le contenu de index au plus récen
 
 Variante des 2 commandes précédentes :
 
-Déplace le pointeur de branche (`master` ou autre) pour pointer sur le commit spécifié, réinitialise l'index mais ne touche pas au working directory.  
+Déplace le pointeur de branche (`master` ou autre) pour pointer sur le `<commit>` spécifié, réinitialise l'index mais ne touche pas au working directory.  
 Toutes les modifications faites depuis `<commit>` sont dans le working dir
 
     git reset <commit>
 
-you should never reset snapshots that have been shared with other developers.
+Pareil mais réinitialise en plus le working dir
+
+    git reset --hard <commit>
+
+**vous ne devriez jamais faire ça si les commit après `<commit>` on déjà été partagé publiquement avec d'autres développeurs**
+
+## récap différences entre checkout et reset
+
+car au début c'est pas clair pour tous le monde
+
+![reset_checkout](http://i.stack.imgur.com/RPeKg.png)
 
 # Remotes
 
