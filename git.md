@@ -61,16 +61,26 @@ contenu du hash :
 ![git snapshots](http://git-scm.com/book/en/v2/book/01-introduction/images/snapshots.png)
 
 
-## Intégrité des données
+### Intégrité des données
 
 Grace aux hash vous pouvez être sur que les données ne sont pas corrompues : **L'intégrité des données est assurée !**
 
-### Vous ne pouvez pas perdre des données (une fois qu'elle sont commité)
+#### Vous ne pouvez pas perdre des données (une fois qu'elle sont commité)
 
-Les actions git ne font qu'ajouter des données dans la base de donnée de git `.git/object`
+Les actions git ne font qu'ajouter des données dans la base de donnée de git `.git/objects`
 Il est (presque) impossible de perdre des données. On peut toujours faire un `undo`.
 
+## Pour les plus Nerds d'entre vous
+
+Implémentation de git en Js/Node écrit en 1000 lignes de code : http://gitlet.maryrosecook.com/docs/gitlet.html
+
 # Workflow
+
+3 états de git dans lesquel les fichiers peuvent etre :
+
+* committed : donnée stocké dans `.git/objects`
+* modified : Donnée modifié mais non encore commité (`working directory`)
+* staged : Données marquées pret à etre commité (stagging area, ou index)
 
 ![workflow](http://git-scm.com/book/en/v2/book/01-introduction/images/areas.png)
 
