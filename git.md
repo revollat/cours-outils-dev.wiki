@@ -201,6 +201,20 @@ Version hype :
 
     git log --graph --decorate --oneline
 
+# Voir les ancienne version du projet, des fichiers, ...
+
+Extraire dans le working dir un version précise d'un fichier et ajout son contenu à l'index (prêt à être commité) :
+
+    git checkout <commit> <file>
+
+Retour à la branche "master"
+
+    git checkout master
+
+Pour que le working dir reflète la version spécifiée :
+
+    git checkout <commit>
+
 # Tuto en ligne avec try git
 
 https://try.github.io
