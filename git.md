@@ -24,7 +24,7 @@ Github est un service web d'hébergement et de gestion de développement de logi
 
 * Retour en local faire un pull
 
-# Fonctionnement interne de Git 
+# Fonctionnement interne de git (ou git démystifié)
 
 ## Concept de Hash (MD5, SHA1, ...)
 
@@ -57,6 +57,14 @@ contenu du hash :
 
     git cat-file -p 6d1983b1a004ae9ef5f3db47f61dc83e53e6c21e
 
+Sur le disque ce fichier contient des données binaires :
+
+    vim .git/objects/6d/1983b1a004ae9ef5f3db47f61dc83e53e6c21e
+    hexdump .git/objects/6d/1983b1a004ae9ef5f3db47f61dc83e53e6c21e
+
+c'est juste des données compressées :
+
+    cat .git/objects/6d/1983b1a004ae9ef5f3db47f61dc83e53e6c21e | openssl zlib -d
 
 ![git snapshots](http://git-scm.com/book/en/v2/book/01-introduction/images/snapshots.png)
 
@@ -150,6 +158,10 @@ Exemples :
 ## Visuellement
 
 ![changes to file](http://git-scm.com/book/en/v2/book/02-git-basics/images/lifecycle.png)
+
+# Inspectez le dépôt
+
+
 
 # Tuto en ligne avec try git
 
