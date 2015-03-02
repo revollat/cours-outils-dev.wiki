@@ -224,9 +224,13 @@ Retour à la branche "master"
 
     git checkout master
 
+`master` tout comme `HEAD` est juste un alias : pointe dur le dernier commit de la branche master
+
 Pour que le working dir reflète la version spécifiée :
 
     git checkout <commit>
+
+`git checkout` Déplace la "tête de lecture" `HEAD`
 
 ![checkout](https://www.atlassian.com/git/images/tutorials/getting-started/viewing-old-commits/01.svg)
 
