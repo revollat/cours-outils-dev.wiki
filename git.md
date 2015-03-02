@@ -70,6 +70,13 @@ c'est juste des données compressées :
 
 ![git snapshots](http://git-scm.com/book/en/v2/book/01-introduction/images/snapshots.png)
 
+Remarquez que le commit courant possède un parent 
+
+    git cat-file -p 0cdab91
+
+En fait, techniquement git enregistre l'historique des commit comme un [Graphe orienté acyclique](http://fr.wikipedia.org/wiki/Graphe_orient%C3%A9_acyclique)
+
+![DAG](http://ericsink.com/vcbe/html/images/repo_history_line.jpg)
 
 ### Intégrité des données
 
