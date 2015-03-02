@@ -257,15 +257,20 @@ Tout comme `git checkout`, `git reset` opère à pusieurs niveaux :
 Annulation de l'ajout d'un fichier à l'index (annule un `git add <file>`)
     git reset <file>
 
-Donc, `git reset` sans argument réinitialise l'index, i.e. annule tous les `git add` qui aurait pu être fait.
+Donc, `git reset` sans argument réinitialise le contenu de index au plus récent commit, i.e. annule tous les `git add` qui aurait pu être fait.
 
-`git reset --hard` enplus de réinitialiser l'index au plus récent commit, fait de meme avec le working dir.  
+`git reset --hard` en plus de réinitialiser l'index au plus récent commit, fait de même avec le working dir.  
 **Attention dans ce cas on perd tout ce qui n'aurait pas été commité**
 
+Variante des 2 commandes précédentes :
+
+Déplace le pointeur de branche (`master` ou autre) pour pointer sur le commit spécifié, réinitialise l'index mais ne touche pas au working directory.  
+Toutes les modifications faites depuis `<commit>` sont dans le working dir
+
+    git reset <commit>
 
 you should never reset snapshots that have been shared with other developers.
 
 # Remotes
 
 https://try.github.io/levels/1/challenges/10
-
