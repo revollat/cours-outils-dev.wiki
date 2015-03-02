@@ -178,21 +178,27 @@ Cf. https://www.gitignore.io/
 Permet de voir l'historique des commits (faire des tests avec la repo https://github.com/symfony/symfony)
 
 Condensé sur une ligne :
+
     git log --oneline
 
 filtrer par auteur :
+
     git log --author="<pattern>"
 
 Filtrer les commentaires des commits :
+
     git log --grep="<pattern>"
 
 Entre deux commits, branch, HEAD
+
     git log <since>..<until>
 
 Log d'un fichier :
+
     git log <file>
 
 Version hype :
+
     git log --graph --decorate --oneline
 
 # Tuto en ligne avec try git
