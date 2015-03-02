@@ -57,9 +57,7 @@ contenu du hash :
 
     git cat-file -p 6d1983b1a004ae9ef5f3db47f61dc83e53e6c21e
 
-Comment cette valeur est calculée ?
-
-
+![git snapshots](http://git-scm.com/book/en/v2/book/01-introduction/images/snapshots.png)
 
 # Tuto en ligne avec try git
 
