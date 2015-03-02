@@ -288,6 +288,16 @@ Pour supprimer les fichiers non tracké (qui ne sont pas sous control de git)
 
     git clean -df
 
+# Réécriture de l'historique
+
+## git commit --amend
+
+Permet de réécrire le dernier commit, combiner avec les ajout dans l'index ou/et modifier le message du commit
+
+## `git reflog` et `git rebase -i`
+
+à voir si on a le temps
+
 # Remotes
 
 https://try.github.io/levels/1/challenges/10
