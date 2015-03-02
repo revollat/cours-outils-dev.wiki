@@ -69,6 +69,9 @@ Grace aux hash vous pouvez être sur que les données ne sont pas corrompues : *
 
 Les actions git ne font qu'ajouter des données dans la base de donnée de git `.git/object`
 Il est (presque) impossible de perdre des données. On peut toujours faire un `undo`.
+
+![](http://git-scm.com/book/en/v2/book/01-introduction/images/areas.png)
+
 # Tuto en ligne avec try git
 
 https://try.github.io
