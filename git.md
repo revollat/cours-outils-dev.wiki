@@ -126,9 +126,26 @@ Exemples :
 
 ## git add
 
+Ajoute les modifications effectuées dans projet vers le stagging area (ou index, d’ailleurs c'est un fichier .git/index).  
+Voyez ça comme une "zone tampon" (ou "buffer" en programmation)
 
+Ce mécanisme va nous permettre de choisir finement ce que l'on veut enregistrer au prochain commit.
+
+Exemples :
+
+    git add <file>
+
+    git add <directory>
+
+    git add -u
+
+    git add .
 
 ## git commit
+
+    git commit -m "<message>"
+
+    git commit -a (équivalent d'un git add -u suivit d'un git commit)
 
 ## Visuellement
 
