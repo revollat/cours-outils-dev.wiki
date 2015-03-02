@@ -8,6 +8,8 @@ Git est un système de gestion de code source décentralisé créer en 2005 par 
 
 Github est un service web d'hébergement et de gestion de développement de logiciels, utilisant le logiciel de gestion de versions Git.
 
+**Vidéo évolution code source symfony2 : https://www.youtube.com/watch?v=w1C0TjCr76I**
+
 # Démo time !
 
 ## En local
@@ -163,6 +165,24 @@ Exemples :
 ![changes to file](http://git-scm.com/book/en/v2/book/02-git-basics/images/lifecycle.png)
 
 # Inspectez le dépôt
+
+## git status
+
+Affiche l’état du working directory et de l'index
+
+Note : on peut ignorer des fichiers/dossiers avec un fichier .gitignore à la racine du projet  
+Cf. https://www.gitignore.io/
+
+## git log
+
+Permet de voir l'historique des commits (faire des tests avec la repo https://github.com/symfony/symfony)
+
+Condensé sur une ligne :
+    git log --oneline
+
+filtrer par auteur :
+
+    git log --author="<pattern>"
 
 
 
