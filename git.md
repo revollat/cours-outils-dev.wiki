@@ -220,13 +220,15 @@ Pour annuler
 
     git checkout HEAD <file>
 
-En effet `HEAD` est juste un pointeur sur le dernier commit
+En effet `HEAD` est juste un pointeur sur le dernier commit  
+`vim .git/HEAD`
 
 Retour à la branche "master"
 
     git checkout master
 
-`master` tout comme `HEAD` est juste un alias : pointe dur le dernier commit de la branche master
+`master` tout comme `HEAD` est juste un alias : pointe dur le dernier commit de la branche master  
+`vim .git/refs/heads/master`
 
 Pour que le working dir reflète la version spécifiée :
 
