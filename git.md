@@ -130,6 +130,10 @@ Exemples :
 
 ## git commit
 
+## Visuellement
+
+![changes to file](http://git-scm.com/book/en/v2/book/02-git-basics/images/lifecycle.png)
+
 # Tuto en ligne avec try git
 
 https://try.github.io
