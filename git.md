@@ -76,11 +76,11 @@ Implémentation de git en Js/Node écrit en 1000 lignes de code : http://gitlet.
 
 # Workflow
 
-3 états de git dans lesquel les fichiers peuvent etre :
+3 "états" de git dans lesquels les fichiers peuvent être :
 
-* committed : donnée stocké dans `.git/objects`
+* committed : donnée stocké (dans `.git/objects`)
 * modified : Donnée modifié mais non encore commité (`working directory`)
-* staged : Données marquées pret à etre commité (stagging area, ou index)
+* staged : Données marquées prêt à être commité (`stagging area`, ou `index`)
 
 ![workflow](http://git-scm.com/book/en/v2/book/01-introduction/images/areas.png)
 
