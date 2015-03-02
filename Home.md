@@ -1,3 +1,5 @@
+![outils](https://pbs.twimg.com/media/B9uruEiIYAAmuiI.jpg)
+
 # Introduction
 
 * _Ce dont il sera question dans ce cours s'applique à tous les technologies (excepté ce qui concerne composer qui est spécifique au monde PHP)_
