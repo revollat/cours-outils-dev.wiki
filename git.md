@@ -111,6 +111,24 @@ Exemple :
 
 ## git config
 
+Permet de paramétrer globalement git ou bien de modifier le comportement d'un dépôt particulier
+
+Exemples :
+
+    git config --global user.name <name>
+
+    git config --global user.email <email>
+
+* `<repo>/.git/config` spécifique à la repo
+* `~/.gitconfig` pour l'utilisateur
+
+# Travailler et sauvegarder ses changements
+
+## git add
+
+
+
+## git commit
 
 # Tuto en ligne avec try git
 
