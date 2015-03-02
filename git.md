@@ -24,11 +24,43 @@ Github est un service web d'hébergement et de gestion de développement de logi
 
 * Retour en local faire un pull
 
+# Fonctionnement interne de Git 
+
+## Concept de Hash (MD5, SHA1, ...)
+
+Exemple : 
+    echo -e 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam aliquam erat tellus, at mollis ex lacinia tincidunt.' | shasum
+
+## Inside GIt
+
+    git clone https://github.com/revollat/test-git-cours.git
+
+Historique des commits :
+
+    git log --oneline
+
+Voir contenu du commit :
+
+    git cat-file -p 0cdab91
+
+Voir contenu du tree :
+
+    git cat-file -p f71c694ccafe9fd54497742552ab9ad7438da2e1
+
+Voir contenu du tree "dir/"
+
+    git cat-file -p b5f9dfb8fcf3c3d93ca64ee918bc9a550060b3a2
+
+Nous constatons que les 2 fichiers "autre.html" et "dir/page.html" on le meme hash
+
+contenu du hash :
+
+    git cat-file -p 6d1983b1a004ae9ef5f3db47f61dc83e53e6c21e
+
+Comment cette valeur est calculée ?
+
+
+
 # Tuto en ligne avec try git
 
 https://try.github.io
-
-# Fonctionnement interne de Git 
-
-## Concept de Hash / MD5
-
