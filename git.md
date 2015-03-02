@@ -8,7 +8,7 @@ Git est un système de gestion de code source décentralisé créer en 2005 par 
 
 Github est un service web d'hébergement et de gestion de développement de logiciels, utilisant le logiciel de gestion de versions Git.
 
-**Vidéo évolution code source symfony2 : https://www.youtube.com/watch?v=w1C0TjCr76I**
+**[Vidéo évolution code source symfony2](https://www.youtube.com/watch?v=w1C0TjCr76I)**
 
 # Démo time !
 
