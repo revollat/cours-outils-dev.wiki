@@ -65,6 +65,10 @@ contenu du hash :
 
 Grace aux hash vous pouvez être sur que les données ne sont pas corrompues : **L'intégrité des données est assurée !**
 
+## Vous ne pouvez pas perdre des données (une fois qu'elle sont commité)
+
+Les actions git ne font qu'ajouter des données dans la base de donnée de git `.git/object`
+Il est (presque) impossible de perdre des données. On peut toujours faire un `undo`.
 # Tuto en ligne avec try git
 
 https://try.github.io
