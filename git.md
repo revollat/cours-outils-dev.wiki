@@ -236,6 +236,7 @@ Pour que le working dir reflète la version spécifiée :
 
 ![checkout](https://www.atlassian.com/git/images/tutorials/getting-started/viewing-old-commits/01.svg)
 
-# Tuto en ligne avec try git
+# Remotes
 
-https://try.github.io
+https://try.github.io/levels/1/challenges/10
+
