@@ -181,10 +181,19 @@ Condensé sur une ligne :
     git log --oneline
 
 filtrer par auteur :
-
     git log --author="<pattern>"
 
+Filtrer les commentaires des commits :
+    git log --grep="<pattern>"
 
+Entre deux commits, branch, HEAD
+    git log <since>..<until>
+
+Log d'un fichier :
+    git log <file>
+
+Version hype :
+    git log --graph --decorate --oneline
 
 # Tuto en ligne avec try git
 
