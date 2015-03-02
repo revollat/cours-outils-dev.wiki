@@ -109,6 +109,8 @@ Workflow basique :
 
 # Démarrer un projet sous git
 
+_NB : Les commandes sont de la forme `git <sous-commande> <arguments>`_
+
 ## git init
 
 Dans un dossier vide ou avec des fichiers source. crée la base de donnée de git (i.e. dossier `.git/`)
