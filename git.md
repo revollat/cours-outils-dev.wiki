@@ -137,6 +137,9 @@ Exemples :
 Ajoute les modifications effectuées dans projet vers le stagging area (ou index, d’ailleurs c'est un fichier .git/index).  
 Voyez ça comme une "zone tampon" (ou "buffer" en programmation)
 
+Pour les curieux, que contient-il exactement : http://stackoverflow.com/questions/4084921/what-does-the-git-index-contain-exactly  
+Ou se référer à la [méthode "add" de gitlet](http://gitlet.maryrosecook.com/docs/gitlet.html#section-135)
+
 Ce mécanisme va nous permettre de choisir finement ce que l'on veut enregistrer au prochain commit.
 
 Exemples :
