@@ -298,6 +298,23 @@ Permet de réécrire le dernier commit, combiner avec les ajout dans l'index ou/
 
 à voir si on a le temps
 
+# Branches (la partie fun commence)
+
+## Démo 
+
+    git checkout -b crazy-experiment
+
+    faire modif + commit
+
+    git checkout master
+
+    git merge crazy-experiment
+
+## Tuto en ligne 
+
+http://pcottle.github.io/learnGitBranching/
+
+
 # Remotes
 
 https://try.github.io/levels/1/challenges/10
