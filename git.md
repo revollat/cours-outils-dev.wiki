@@ -275,11 +275,12 @@ Pareil mais réinitialise en plus le working dir
 
 **vous ne devriez jamais faire ça si les commit après `<commit>` on déjà été partagé publiquement avec d'autres développeurs**
 
-## récap différences entre checkout et reset
+## Pour aller plus loin dans la compréhension des différences entre reset, revert et checkout
 
-car au début c'est pas clair pour tous le monde
+http://stackoverflow.com/questions/3639342/whats-the-difference-between-git-reset-and-git-checkout
+http://stackoverflow.com/questions/8358035/whats-the-difference-between-git-revert-checkout-and-reset
 
-![reset_checkout](http://i.stack.imgur.com/RPeKg.png)
+mais ne vous inquiétez pas trop, les interface graphiques simplifient grandement cette partie, croyez moi, si vous vous sentez un peu embrouillé ça ne vous emperchera pas d'utiliser git efficacement... ça viendra avec le temps :)
 
 # Remotes
 
