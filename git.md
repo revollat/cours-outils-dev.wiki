@@ -82,7 +82,35 @@ Implémentation de git en Js/Node écrit en 1000 lignes de code : http://gitlet.
 * modified : Donnée modifié mais non encore commité (`working directory`)
 * staged : Données marquées prêt à être commité (`stagging area`, ou `index`)
 
+Workflow basique :
+
+* Travailler sur vos fichiers (dans le working directory)
+* ajouter vos modification à l'index
+* Faire un commit, qui prend les fichiers tel qu'il sont dans l'index et les enregistre dans votre dossier `.git/`
+
 ![workflow](http://git-scm.com/book/en/v2/book/01-introduction/images/areas.png)
+
+# Démarrer un projet sous git
+
+## git init
+
+Dans un dossier vide ou avec des fichiers source. crée la base de donnée de git (i.e. dossier `.git/`)
+
+## git clone
+
+Copie un dépôt existant (avec toute l'historique du projet)
+Le dépôt cloné est une copie exacte du dépôt original (il n'y a pas de notion de dépôt central qui contient toute les données et de votre copie qui contiendrait juste votre travail.
+
+![repo-to-repo](https://www.atlassian.com/git/images/tutorials/getting-started/setting-up-a-repository/02.svg)
+
+Exemple :
+
+    git clone ssh://john@example.com/path/to/my-project.git 
+    cd my-project
+    # Start working on the project
+
+## git config
+
 
 # Tuto en ligne avec try git
 
