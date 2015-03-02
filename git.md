@@ -238,6 +238,33 @@ Pour que le working dir reflète la version spécifiée :
 
 ![checkout](https://www.atlassian.com/git/images/tutorials/getting-started/viewing-old-commits/01.svg)
 
+# Annuler les changements
+
+## git revert
+
+Crée un commit qui "défait" les modifications du commit spécifié
+
+    git revert <commit>
+
+`git revert` ajoute seulement un nouveau commit, il préserve l'historique des commits.
+
+## git reset
+
+Si `git revert` est la méthode "douce" pour annuler des modifications/commits, `git reset` est la méthode "brute"
+
+Tout comme `git checkout`, `git reset` opère à pusieurs niveaux :
+
+Annulation de l'ajout d'un fichier à l'index (annule un `git add <file>`)
+    git reset <file>
+
+Donc, `git reset` sans argument réinitialise l'index, i.e. annule tous les `git add` qui aurait pu être fait.
+
+`git reset --hard` enplus de réinitialiser l'index au plus récent commit, fait de meme avec le working dir.  
+**Attention dans ce cas on perd tout ce qui n'aurait pas été commité**
+
+
+you should never reset snapshots that have been shared with other developers.
+
 # Remotes
 
 https://try.github.io/levels/1/challenges/10
