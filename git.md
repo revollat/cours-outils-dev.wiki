@@ -57,7 +57,13 @@ contenu du hash :
 
     git cat-file -p 6d1983b1a004ae9ef5f3db47f61dc83e53e6c21e
 
+
 ![git snapshots](http://git-scm.com/book/en/v2/book/01-introduction/images/snapshots.png)
+
+
+## Intégrité des données
+
+Grace aux hash vous pouvez être sur que les données ne sont pas corrompues : **L'intégrité des données est assurée !**
 
 # Tuto en ligne avec try git
 
