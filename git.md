@@ -214,6 +214,12 @@ Extraire dans le working dir un version précise d'un fichier et ajout son conte
 
     git checkout <commit> <file>
 
+Pour annuler 
+
+    git checkout HEAD <file>
+
+En effet `HEAD` est juste un pointeur sur le dernier commit
+
 Retour à la branche "master"
 
     git checkout master
@@ -221,6 +227,8 @@ Retour à la branche "master"
 Pour que le working dir reflète la version spécifiée :
 
     git checkout <commit>
+
+![checkout](https://www.atlassian.com/git/images/tutorials/getting-started/viewing-old-commits/01.svg)
 
 # Tuto en ligne avec try git
 
