@@ -282,6 +282,12 @@ http://stackoverflow.com/questions/8358035/whats-the-difference-between-git-reve
 
 mais ne vous inquiétez pas trop, les interface graphiques simplifient grandement cette partie, croyez moi, si vous vous sentez un peu embrouillé ça ne vous emperchera pas d'utiliser git efficacement... ça viendra avec le temps :)
 
+## git clean
+
+Pour supprimer les fichiers non tracké (qui ne sont pas sous control de git)
+
+    git clean -df
+
 # Remotes
 
 https://try.github.io/levels/1/challenges/10
