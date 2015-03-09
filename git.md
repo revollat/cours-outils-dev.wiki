@@ -310,11 +310,15 @@ Permet de réécrire le dernier commit, combiner avec les ajout dans l'index ou/
 
     git merge crazy-experiment
 
-## Tuto en ligne 
+## Recap
 
+Commandes pour voir structure .git/objects (cf au début du cours)
+
+Recap sur les branches (locales et distantes)
+
+Merge avec résolution de conflit
+
+rebase / reflog
+
+Tuto en ligne  
 http://pcottle.github.io/learnGitBranching/
-
-
-# Remotes
-
-https://try.github.io/levels/1/challenges/10
