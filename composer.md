@@ -139,4 +139,5 @@ Ajouter vos propres classes :
 * Monolog
 * Twig
 * Doctrine Dbal
-
+* Swiftmailer 
+* Symfony\Yaml
