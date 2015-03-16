@@ -27,10 +27,12 @@ ensuite push dans hub public puis run d'un autre serveur ....
 
 -------------
 
-
+```
 docker run --name appli -d -v $PWD:/var/www -p 80:80 revollat/nginx-php-composer
+
+docker exec appli bash -c "chown www-data:www-data /var/www"
 
 docker exec -it appli bash -c "su - www-data"
 
 composer install --prefer-dist
-
+```
