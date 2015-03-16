@@ -83,12 +83,19 @@ function __autoload($className) {
 }
 ```
 
+### Standard PSR
+
+http://www.php-fig.org/psr/psr-4/
+
+
 # Namespace
 
-ezgzeg
-
+https://www.youtube.com/watch?v=d1kDT8YFAhI
 
 # Composer
+
+Téléchargement de packages/librairies, gestion de dépendances, MàJ, autoloading.
+
 
 un fichier à inclure :
 
