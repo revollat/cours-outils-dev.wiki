@@ -5,7 +5,7 @@
 
 # Autoloading
 
-éviter d'avoir à inclure tous les fichier php qui contiennent les définitions des classes.
+éviter d'avoir à inclure tous les fichiers PHP qui contiennent les définitions des classes.
 
 On peut utiliser l'autoloading "à la main" :
 
@@ -35,6 +35,28 @@ try {
     echo $e->getMessage(), "\n";
 }
 ?>
+```
+
+Avec `spl_autoload_register` on peut appeler une "chaine" d'autoloaders :
+
+```php
+<?php
+function autoloadModel($className) {
+    $filename = "models/" . $className . ".php";
+    if (is_readable($filename)) {
+        require $filename;
+    }
+}
+ 
+function autoloadController($className) {
+    $filename = "controllers/" . $className . ".php";
+    if (is_readable($filename)) {
+        require $filename;
+    }
+}
+ 
+spl_autoload_register("autoloadModel");
+spl_autoload_register("autoloadController");
 ```
 
 # Namespace
