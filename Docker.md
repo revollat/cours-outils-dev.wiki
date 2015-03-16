@@ -26,6 +26,10 @@ ensuite push dans hub public puis run d'un autre serveur ....
 
 
 -------------
+https://github.com/revollat/docker-nginx-php-composer
+
+https://registry.hub.docker.com/u/revollat/nginx-php-composer/
+
 
 ```
 docker run --name appli -d -v $PWD:/var/www -p 80:80 revollat/nginx-php-composer
