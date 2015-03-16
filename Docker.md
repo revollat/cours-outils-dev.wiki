@@ -6,3 +6,10 @@ http://fr.slideshare.net/jpetazzo/introduction-to-docker-december-2014-tour-de-f
 
 https://docs.docker.com/introduction/understanding-docker/
 
+=======
+
+Lancement d'une image :
+
+docker run -d -p 8099:80 tutum/apache-php
+
+
