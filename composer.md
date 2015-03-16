@@ -1,8 +1,3 @@
-* Symfony HTTPfoundation
-* Monolog
-* Twig
-* Doctrine Dbal
-
 # Autoloading
 
 éviter d'avoir à inclure tous les fichiers PHP qui contiennent les définitions des classes.
@@ -106,7 +101,7 @@ c) You declare the things you depend on.
 
 d) Composer finds out which versions of which packages need to be installed, and installs them (meaning it downloads them into your project).
 
-### déclarer une dépendance
+### Usage basique
 
 ```json
 {
@@ -115,7 +110,6 @@ d) Composer finds out which versions of which packages need to be installed, and
     }
 }
 ```
-
 
 un fichier à inclure :
 
@@ -134,3 +128,15 @@ Ajouter vos propres classes :
     }
 }
 ```
+
+### fichier composer.lock
+
+### site packagist
+
+### Libs à tester
+
+* Symfony HTTPfoundation
+* Monolog
+* Twig
+* Doctrine Dbal
+
