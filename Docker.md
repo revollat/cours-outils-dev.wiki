@@ -12,4 +12,12 @@ Lancement d'une image :
 
 docker run -d -p 8099:80 tutum/apache-php
 
+clonner 
+https://github.com/revollat/cours-docker
 
+puis :
+docker build -t my-php-app .
+
+docker run -d -p 8099:80 my-php-app
+
+ensuite push dans hub public puis run d'un autre serveur ....
