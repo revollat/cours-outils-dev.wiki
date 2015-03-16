@@ -141,3 +141,9 @@ Ajouter vos propres classes :
 * Doctrine Dbal
 * Swiftmailer 
 * Symfony\Yaml
+
+
+http://www.phptherightway.com/
+
+en français :
+http://eilgin.github.io/php-the-right-way/
