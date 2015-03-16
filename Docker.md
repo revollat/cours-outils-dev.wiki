@@ -21,3 +21,16 @@ docker build -t my-php-app .
 docker run -d -p 8099:80 my-php-app
 
 ensuite push dans hub public puis run d'un autre serveur ....
+
+
+
+
+-------------
+
+
+docker run --name appli -d -v $PWD:/var/www -p 80:80 revollat/nginx-php-composer
+
+docker exec -it appli bash -c "su - www-data"
+
+composer install --prefer-dist
+
