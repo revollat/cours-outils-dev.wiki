@@ -59,7 +59,7 @@ spl_autoload_register("autoloadModel");
 spl_autoload_register("autoloadController");
 ```
 
-## The PEAR Coding Standard
+### The PEAR Coding Standard
 
 `Zend_Translate` définie dans `file Zend/Translate.php`
 
