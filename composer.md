@@ -96,6 +96,26 @@ https://www.youtube.com/watch?v=d1kDT8YFAhI
 
 Téléchargement de packages/librairies, gestion de dépendances, MàJ, autoloading.
 
+The problem that Composer solves is this:
+
+a) You have a project that depends on a number of libraries.
+
+b) Some of those libraries depend on other libraries.
+
+c) You declare the things you depend on.
+
+d) Composer finds out which versions of which packages need to be installed, and installs them (meaning it downloads them into your project).
+
+### déclarer une dépendance
+
+```json
+{
+    "require": {
+        "monolog/monolog": "1.2.*"
+    }
+}
+```
+
 
 un fichier à inclure :
 
@@ -107,8 +127,10 @@ y'a plus qu'a utiliser les classes :
 
 Ajouter vos propres classes :
 
+```json
 {
     "autoload": {
         "psr-4": {"Acme\\": "src/"}
     }
 }
+```
