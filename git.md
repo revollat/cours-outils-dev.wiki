@@ -64,7 +64,6 @@ Sur le disque ce fichier contient des données binaires :
     vim .git/objects/6d/1983b1a004ae9ef5f3db47f61dc83e53e6c21e
 
 
-
 c'est juste des données compressées :
 
     printf "\x1f\x8b\x08\x00\x00\x00\x00\x00" |cat - 1983b1a004ae9ef5f3db47f61dc83e53e6c21e |gzip -dc
@@ -78,6 +77,9 @@ Remarquez que le commit courant possède un parent
 En fait, techniquement git enregistre l'historique des commit comme un [Graphe orienté acyclique](http://fr.wikipedia.org/wiki/Graphe_orient%C3%A9_acyclique)
 
 ![DAG](http://ericsink.com/vcbe/html/images/repo_history_line.jpg)
+
+![workflow2](http://progit.couchone.com/progit/_design/chacon/figures/18333fig0301-tn.png)
+
 
 ### Intégrité des données
 
