@@ -62,11 +62,12 @@ contenu du hash :
 Sur le disque ce fichier contient des données binaires :
 
     vim .git/objects/6d/1983b1a004ae9ef5f3db47f61dc83e53e6c21e
-    hexdump .git/objects/6d/1983b1a004ae9ef5f3db47f61dc83e53e6c21e
+
+
 
 c'est juste des données compressées :
 
-    cat .git/objects/6d/1983b1a004ae9ef5f3db47f61dc83e53e6c21e | openssl zlib -d
+    printf "\x1f\x8b\x08\x00\x00\x00\x00\x00" |cat - 1983b1a004ae9ef5f3db47f61dc83e53e6c21e |gzip -dc
 
 ![git snapshots](http://git-scm.com/book/en/v2/book/01-introduction/images/snapshots.png)
 
